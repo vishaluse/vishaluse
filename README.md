@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Vishal 👋
 
-<!--
-**vishaluse/vishaluse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer and product builder interested in creating practical solutions through technology.
 
-Here are some ideas to get you started:
+### What I'm interested in
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 AI agents and LLM-powered applications
+- 🧠 AI development and automation
+- 🛠️ Building useful developer tools
+- 📚 Open-source educational resources
+
+### Technologies I've worked with
+
+- **Languages:** JavaScript, Python, PHP
+- **Backend:** Node.js, Laravel
+- **Frontend:** Vue.js
+- **Interests:** APIs, AI integrations, automation
+
+### What I'm working towards
+
+Exploring AI agents, experimenting with emerging technologies, and building practical open-source projects that help developers learn and build better software.
+
+### Connect with me
+
+- GitHub: [@vishaluse](https://github.com/vishaluse)
